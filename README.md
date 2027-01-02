@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/0125-valid-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/yasharma2811/LEETCODE-QUESTION/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Sliding Window
